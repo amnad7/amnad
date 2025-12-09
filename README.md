@@ -1,4 +1,3 @@
-#AMNAD
 # Mon Premier Projet
 
 ## Description
